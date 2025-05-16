@@ -1,4 +1,4 @@
-# Data anomalies cause unprecedented estimate for the economic commitment of climate change
+# Data anomalies and the economic commitment of climate change
 
 Replication code for Nature Matters Arising (Bearpark, Hogan and Hsiang 2024)
 
